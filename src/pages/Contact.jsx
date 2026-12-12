@@ -54,7 +54,7 @@ export default function Contact() {
       <Seo {...PAGES['/contact']} />
       <section className="pagehead">
         <div className="wrap">
-          <h1>Get a quote</h1>
+          <h1>Request a <em>quote.</em></h1>
           <p className="lede">Tell us about your vehicle. Rather talk? Call <a href={`tel:${BIZ.tel}`}>{BIZ.phone}</a>.</p>
         </div>
       </section>
